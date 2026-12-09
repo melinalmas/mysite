@@ -5,6 +5,6 @@ urlpatterns = [
    # path('https-test',http_test),
     path('json-test',json_test),
     path('',website_views),
-    path('home',index_views),
-    path('about',about_views)
+    path('about',about_views),
+    path('home',index_view)
 ]
