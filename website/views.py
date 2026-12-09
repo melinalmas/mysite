@@ -15,6 +15,5 @@ def website_views(request):
 def about_views(request):
     return HttpResponse('<h1> about _ page <h1>')
 
-
 def index_view(request):
-    return render(request, 'index.html')
+    return render(request, 'templates/index.html')
